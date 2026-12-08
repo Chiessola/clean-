@@ -1,6 +1,6 @@
 <?php
-// ⚙️ CONFIG : valeurs données par votre hébergeur (cPanel > MySQL Databases)
-$DB=['host'=>'localhost','name'=>'NOM_BASE','user'=>'UTILISATEUR','pass'=>'MOT_DE_PASSE'];
+//  CONFIG : valeurs données par votre hébergeur (cPanel > MySQL Databases)
+$DB=['host'=>'sql304.infinityfree.com','name'=>'if0_43648997_XXX','user'=>'if0_43648997','pass'=>'Ez6RyAcDfD'];
 date_default_timezone_set('Africa/Douala'); session_set_cookie_params(['httponly'=>true,'samesite'=>'Lax']); session_start();
 header('Content-Type: application/json; charset=utf-8');
 $db=new PDO("mysql:host={$DB['host']};dbname={$DB['name']};charset=utf8mb4",$DB['user'],$DB['pass'],[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC,PDO::ATTR_EMULATE_PREPARES=>false]);
